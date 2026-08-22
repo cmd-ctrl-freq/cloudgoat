@@ -250,6 +250,15 @@ Starting with a very limited set of permissions, the attacker is able to leverag
 
 ---
 
+### saml_provider_hijack (Medium)
+`cloudgoat create saml_provider_hijack`
+
+In this scenario, you start as an IT user responsible for rotating the signing certificate on the corporate SSO identity provider. You must recognize that the ability to update that identity provider's metadata is the ability to control who it can authenticate as, swap in a certificate of your own, forge a SAML assertion, and use it to assume a privileged role that trusts the provider - all without ever holding an `sts:AssumeRole*` permission yourself.
+
+[Visit Scenario Page.](cloudgoat/scenarios/aws/saml_provider_hijack/README.md)
+
+---
+
 ### ec2_ssrf (Medium)
 `cloudgoat create ec2_ssrf`
 
