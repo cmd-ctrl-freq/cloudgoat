@@ -257,6 +257,7 @@ In this scenario, you start as an IT user responsible for rotating the signing c
 
 [Visit Scenario Page.](cloudgoat/scenarios/aws/saml_provider_hijack/README.md)
 
+Contributed by David Fentz
 ---
 
 ### ec2_ssrf (Medium)
